@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap');
+
+* {
+  padding:0;
+  margin:0;
+  box-sizing:border-box;
+}
+:root {
+  - Blue 100: hsl(225, 100%, 94%);
+- Blue 700: hsl(245, 75%, 52%);
+- Blue 50: hsl(225, 100%, 98%);
+- Gray 600: hsl(224, 23%, 55%);
+- Blue 950: hsl(223, 47%, 23%);
+}
+
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background: hsl(225, 100%, 94%);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+.card {
+  background: hsl(225, 100%, 98%);
+  border-radius:20px;
+  width:87%;
+  max-width:350px;
+  
+}
+
+.image-container img {
+  width:100%;
+  display:block;
+  border-top-left-radius:20px;
+  border-top-right-radius:20px;
+}
+
+.card h1 {
+  padding:0 20px;
+  text-align:center;
+  margin-top:30px;
+  margin-bottom:15px;
+  color: hsl(223, 47%, 23%);
+  font-size:20px;
+  font-weight:900;
+}
+
+.card .paragraph p {
+  padding:0 20px;
+  text-align:center;
+  line-height:1.6;
+  color: hsl(224, 23%, 55%);
+}
+
+.plan {
+  display:flex;
+  align-items:center;
+  background-color: #eef2ff;
+  padding:15px;
+  margin:20px 15px;
+  border-radius:10px;
+}
+
+.plan img {
+  margin-left:13px;
+}
+
+.plan-text {
+  display:flex;
+  flex-direction:column;
+  margin-left:15px;
+}
+
+.plan-text p {
+  font-size:15px;
+  margin-left:8px;
+  color: hsl(224, 23%, 55%);
+}
+
+.plan-text h3 {
+  margin-left:8px;
+  font-size:14px;
+  font-weight:900;
+}
+
+.plan a {
+  font-size:13px;
+  margin-right:13px;
+  margin-left:auto;
+  color: hsl(245, 75%, 52%);
+  font-weight:900;
+}
+
+.card button {
+  border:none;
+  padding:15px 50px;
+  background-color: hsl(245, 75%, 52%);
+  color:white;
+  border-radius:10px;
+  font-weight:500;
+  width:90%;
+  margin:0px 15px;
+  margin-bottom:20px;
+  font-size:15px;
+}
+
+.cancel {
+  font-size:14px;
+  text-align:center;
+  font-weight:900;
+  margin-bottom:30px;
+  color: hsl(224, 23%, 55%);
+}
